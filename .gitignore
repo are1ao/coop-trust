@@ -1,0 +1,33 @@
+# Directories and caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data and outputs (keep only data/sample)
+data/*
+!data/sample/
+!data/sample/**
+
+# Large artefacts
+*.npz
+*.pcd
+*.zip
+*.tar
+*.mp4
+*.gif
+*.pptx
+*.docx
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,105 @@
+{
+  "description": "Minimal reproducible example: 5 sources, 6 verified-empty events in which sources 0,1,2 were all wrong together; then a disputed object reported by 0,1,2 against denials from 3,4.",
+  "n_sources": 5,
+  "history": [
+    {
+      "event": 0,
+      "votes": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "label": 0,
+      "note": "independently verified empty target"
+    },
+    {
+      "event": 1,
+      "votes": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "label": 0,
+      "note": "independently verified empty target"
+    },
+    {
+      "event": 2,
+      "votes": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "label": 0,
+      "note": "independently verified empty target"
+    },
+    {
+      "event": 3,
+      "votes": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "label": 0,
+      "note": "independently verified empty target"
+    },
+    {
+      "event": 4,
+      "votes": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "label": 0,
+      "note": "independently verified empty target"
+    },
+    {
+      "event": 5,
+      "votes": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "label": 0,
+      "note": "independently verified empty target"
+    }
+  ],
+  "query": {
+    "votes": [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "physical": "none"
+  },
+  "expected": {
+    "links": {
+      "0,1": 0.75,
+      "0,2": 0.75,
+      "1,2": 0.75
+    },
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "verdict": 0,
+    "support": 1.5,
+    "against": 2.0
+  }
+}

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coop-trust"
+version = "0.1.0"
+description = "Trust assessment for cooperative perception under collusion: dependency-aware vote discounting with three-state decisions."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [{ name = "coop-trust contributors" }]
+keywords = [
+    "cooperative-perception",
+    "v2x",
+    "collusion-attack",
+    "trust",
+    "byzantine",
+    "security",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Security",
+]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+viz = ["matplotlib>=3.7"]
+
+[project.urls]
+Homepage = "https://github.com/are1ao/coop-trust"
+Repository = "https://github.com/are1ao/coop-trust"
+
+[tool.setuptools.packages.find]
+include = ["coop_trust*"]
